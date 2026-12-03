@@ -5,40 +5,94 @@
   font-family: sans-serif;
 }
 
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Black Navbar */
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 15px 30px;
-  background-color: #222;
-  color: white;
+  background-color: #000000;
 }
 
 .logo {
   font-size: 20px;
   font-weight: bold;
+  color: #ffffff;
 }
 
+/* Yellow Navbar Buttons with Hover & Active Underline */
 .nav-links {
   display: flex;
-  gap: 15px;
+  gap: 25px;
 }
 
-button {
-  padding: 8px 16px;
-  cursor: pointer;
+.nav-links button {
+  background: none;
   border: none;
-  border-radius: 4px;
-  background-color: #007bff;
-  color: white;
+  color: #ffeb3b;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 5px 4px;
+  border-bottom: 2px solid transparent;
 }
 
-button.logout-btn {
+.nav-links button:hover,
+.nav-links button.active {
+  border-bottom: 2px solid #ffeb3b;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.username-text {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Base Button Style */
+.btn {
+  padding: 8px 18px;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.login-btn {
+  background-color: #28a745;
+}
+
+.logout-btn {
   background-color: #dc3545;
 }
 
+.submit-btn {
+  background-color: #007bff;
+}
+
+/* White Background Page */
 .hero {
-  height: 80vh;
+  flex: 1;
+  background-color: #2e5ccf;
+  padding: 30px;
+  color: #000000;
+}
+
+.center-box {
+  height: 70vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -49,15 +103,16 @@ button.logout-btn {
 .login-form {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
   width: 280px;
-  padding: 20px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
+  padding: 25px;
+  background-color: #f8f9fa;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
 }
 
 .login-form input {
-  padding: 8px;
-  border: 1px solid #ccc;
+  padding: 10px;
+  border: 1px solid #cccccc;
   border-radius: 4px;
 }
