@@ -1,0 +1,20 @@
+Describe any three apps u have created in class ( what app and what i learned from there )?
+
+App : 1 - 
+
+* Movie App - 
+- Fetched all movie data from TMDB api key
+- used .env to store the api key
+- searching movie by title 
+- handling user login and logout 
+
+App : 2 - 
+
+* Image carousel -
+- used swiper library that has previous and next arrow buttons to go onto the next Image
+- also autoplays in a loop when left idle
+- useful for websites that wants to display entire image gallery
+- saves time, instead of writing entire code to swipe images we can use inbuilt swiper library we just need to provide with array of images
+
+App : 3 -
+
