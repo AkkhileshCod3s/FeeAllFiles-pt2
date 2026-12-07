@@ -57,3 +57,19 @@ It contains the styling of the application, including colours, fonts, buttons, b
 13. script.txt
 
 It contains the SQL commands required to create the notes table in Supabase and apply security policies so users can access only their own notes.
+
+4. Explain the flow of the complete system.
+First, the user opens the Home page and selects Login or Signup. After successful authentication through Supabase, the user enters the Notes page. The application fetches their saved notes from the database. Users can add, edit or delete notes. When they logout, their session ends and they return to the Home page.
+1. The app starts from main.jsx.
+2. App.jsx decides which page should be shown.
+3. The Home page appears first.
+4. If the user is not registered, they open the signup page and create an account.
+5. Supabase creates the account, and the user goes to the login page.
+6. The user enters their email and password.
+7. UseAuthStore.js sends the login request to Supabase.
+8. If login succeeds, Protected.jsx allows the user to open the Notes page.
+9. Notes.jsx asks UseNotesStore.jsx to load the user’s saved notes.
+10. Supabase fetches only the notes belonging to the logged-in user.
+11. The user can add, edit, or delete notes.
+12. UseNotesStore.jsx updates Supabase and immediately updates the notes displayed on screen.
+13. When the user logs out, the session ends and the saved notes are cleared from the app’s memory.
