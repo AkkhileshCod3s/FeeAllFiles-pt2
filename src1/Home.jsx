@@ -1,4 +1,4 @@
-import imgUrl from "./images/harry.jpg";
+import imgUrl from "./images/stranger-things.jpg";
 import { useNavigate } from "react-router-dom";
 
 export default function Home() {
