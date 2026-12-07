@@ -1,0 +1,59 @@
+1. What files are used in the Notes App?
+The project contains 13 files: App.jsx, Home.jsx, Notes.jsx, SignIn.jsx, SignUp.jsx, Protected.jsx, Session.jsx, UseAuthStore.js, UseNotesStore.jsx, supabaseClient.js, main.jsx, index.css and script.txt. Each file has a different responsibility, such as login, signup, notes management, database connection and styling.
+
+2. What is the need for these files in the project?
+These files divide the application into smaller parts so that the code is easier to understand, manage and update. Each file performs a particular task, such as authentication, database operations, page navigation or styling. Together, they make the Notes App work properly.
+
+2. What is written in each file?
+
+1. App.jsx
+
+It is the main application file. It manages all the routes, connects different pages like Login, Signup and Notes, and controls which page appears when the user visits a particular URL.
+
+2. Home.jsx
+
+It creates the home page of the application. It displays a background image and a Login button that takes the user to the login page.
+
+3. Notes.jsx
+
+It manages the main notes page. Users can create, view, edit and delete their notes. It also contains the logout button and displays the user's saved notes.
+
+4. SignIn.jsx
+
+It handles the login process. The user enters their email and password, and the file checks the login details through the authentication store.
+
+5. SignUp.jsx
+
+It handles new user registration. It takes the user's name, email and password, checks the entered details and creates a new account.
+
+6. Protected.jsx
+
+It protects the Notes page from unauthorized users. If someone is not logged in, it automatically redirects them to the login page.
+
+7. Session.jsx
+
+It checks whether the user is already logged in when the application opens. It also keeps track of login and logout changes.
+
+8. UseAuthStore.js
+
+It manages authentication-related data using Zustand. It contains functions for signup, signin and signout and stores the currently logged-in user's information.
+
+9. UseNotesStore.jsx
+
+It manages all notes-related operations. It contains functions to fetch, add, update and delete notes from the Supabase database.
+
+10. supabaseClient.js
+
+It creates the connection between our application and Supabase using the project URL and API key. It allows the application to communicate with the database.
+
+11. main.jsx
+
+It is the starting point of the React application. It loads the CSS file and renders the main App component inside the HTML root element.
+
+12. index.css
+
+It contains the styling of the application, including colours, fonts, buttons, backgrounds, layouts, spacing and responsive design.
+
+13. script.txt
+
+It contains the SQL commands required to create the notes table in Supabase and apply security policies so users can access only their own notes.
