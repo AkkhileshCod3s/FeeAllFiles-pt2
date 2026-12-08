@@ -15,3 +15,43 @@ The use of SkillSync is to make learning more accessible and reciprocal by letti
 * Managing connections: Users can connect with potential learning partners and keep track of their connections.
 
 4 - Where are this used (destructuring, search, sort, map, reduce, slice, filter, spread) ?
+
+1. Destructuring
+Destructuring extracts specific values from objects or arrays into separate variables. In SkillSync, it helps access user details, profile data, and context values cleanly without repeating long object paths, making the code shorter and easier to read.
+
+Used in: AppContext.jsx, Explore.jsx, Profile.jsx, LearningPlan.jsx, Sessions.jsx
+
+2. Search
+Search lets users find peers based on their name, college, bio, skill level, and skills. It filters profiles by matching their details against what the user types into the search input.
+
+Used in: Explore.jsx, logic.js
+
+3. Sort
+sort() arranges items in a specific order. In SkillSync, it is used to order profiles alphabetically by name, by rating, or by match score, and to order sessions by their scheduled date.
+
+Used in: Explore.jsx, Sessions.jsx, logic.js
+
+4. map()
+map() loops through an array and returns a new array of transformed items. In SkillSync, it renders UI lists—such as navigation links, profile cards, teaching/learning skills, connections, sessions, reviews, and learning plan milestones—and also shapes data records for the frontend.
+
+Used in: Navbar.jsx, MatchCard.jsx, Connections.jsx, Explore.jsx, Profile.jsx, Sessions.jsx, normalize.js
+
+5. reduce()
+reduce() processes all items in an array to produce a single value. In SkillSync, it mainly finds the highest existing ID among records so the app can generate the next unique ID for new users, skills, connections, sessions, reviews, learning plans, and milestones.
+
+Used in: api.js
+
+6. filter()
+filter() creates a new array containing only the items that pass a given condition. In SkillSync, it is used to hide the current user's own profile, find matching peers, separate sent and received connection requests, split upcoming and completed sessions, and remove skills from lists.
+
+Used in: Explore.jsx, Connections.jsx, Dashboard.jsx, Sessions.jsx, ProfileSetup.jsx, logic.js, api.js
+
+7. slice()
+slice() copies a portion of an array (or string) without changing the original data. In SkillSync, it is used to show a limited number of profiles, skills, or suggestions, and to grab the first two letters of a user's name for avatar initials.
+
+Used in: Explore.jsx, Dashboard.jsx, ProfileSetup.jsx, ui.jsx, normalize.js
+
+8. Spread Operator (...)
+The spread operator expands or copies elements from arrays and properties from objects. In SkillSync, it helps update React state immutably, add new skills, copy profile details, merge skill lists, and remove duplicates when paired with Set.
+
+Used in: ProfileSetup.jsx, Profile.jsx, Login.jsx, Signup.jsx, Explore.jsx, logic.js, Navbar.jsx, ui.jsx
