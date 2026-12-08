@@ -1,0 +1,17 @@
+Project - Skill Sync
+
+1 - What is the project ?
+SkillSync is a peer-to-peer skill-swapping platform. Instead of paying money for every learning interaction, users can share skills they know and learn skills they want to develop.
+
+2 - What is the use of the project ?
+The use of SkillSync is to make learning more accessible and reciprocal by letting people exchange practical knowledge directly with peers instead of paying for every course or tutoring session.
+
+3 - Five Functionaities of the project ?
+
+* Listing teachable and learnable skills: Users can state the skills they can teach others and the skills they want to learn.
+* Exploring and matching with peers: user can browser profiles and discover people whose teachable skills match the skills they want to learn.
+* Scheduling learning sessions: Users can plan or schedule learning sessions with peers.
+* Maintaining a learning plan: Users can organize and update what they want to learn next.
+* Managing connections: Users can connect with potential learning partners and keep track of their connections.
+
+4 - Where are this used (destructuring, search, sort, map, reduce, slice, filter, spread) ?
